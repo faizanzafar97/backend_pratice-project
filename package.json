@@ -1,0 +1,25 @@
+{
+  "name": "backend-practice-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "root/server.js",
+  "scripts": {
+    "start": "node root/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faizanzafar97/backend_pratice-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/faizanzafar97/backend_pratice-project/issues"
+  },
+  "homepage": "https://github.com/faizanzafar97/backend_pratice-project#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
